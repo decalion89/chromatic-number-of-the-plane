@@ -1,0 +1,14 @@
+# data/W_moser_orbit_9_33.json, checked again by a separately written program: scripts/independent_check_orbit_witness.py
+# (its own arithmetic in Q(sqrt3, sqrt11), every pair decided exactly, no code from hn/). The formula follows the
+# encoding of W_moser_orbit_9_33_drat_trim_verification.txt and comes out byte-identical (same sha256).
+# CaDiCaL 3.1.0 and drat-trim (commit 2e3b2dc0ecf938addbd779d42877b6ed69d9a985), Python 3.13, 28 November 2026.
+# Contributed by Parham Ardehaly.
+$ python3 scripts/independent_check_orbit_witness.py --solver cadical --drat-trim drat-trim
+W_moser_orbit_9_33.json: 187 distinct points; exact distances over Q(sqrt3, sqrt11)
+  508 edges at d^2 = 1, 243 at (9 - sqrt33)/6, 252 at (9 + sqrt33)/6
+  5-colouring formula: 935 variables, 5202 clauses, sha256 1c4572e3cce339b8d3e3253740bf1a2f90054ff2beb8a07fd0817b59bf9cc89a
+  unit edges alone: SAT [0.0s]; the colouring found is proper (checked) and gives 142 orbit pair(s) one colour
+  cadical: s UNSATISFIABLE [2.4s]
+  drat-trim: c 53419 of 93434 lemmas in core using 1972152 resolution steps [1.9s]
+  drat-trim: c 0 RAT lemmas in core; 25931 redundant literals in core lemmas [1.9s]
+  drat-trim: s VERIFIED [1.9s]

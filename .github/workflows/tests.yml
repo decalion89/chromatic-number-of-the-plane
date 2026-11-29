@@ -50,4 +50,4 @@ jobs:
           tests/test_ring_geometry.py tests/test_tight_four.py tests/test_fast_agrees.py
           tests/test_neighbourhoods_are_bipartite.py tests/test_kappa.py tests/test_transversal.py
           tests/test_forced.py tests/test_multispindle.py tests/test_mixed.py
-          tests/test_winding.py tests/test_winding_family.py tests/test_forbidden_distances.py
+          tests/test_winding.py tests/test_winding_family.py tests/test_forbidden_distances.py tests/test_independent_check_orbit_witness.py
