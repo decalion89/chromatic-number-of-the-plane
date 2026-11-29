@@ -11480,3 +11480,18 @@ measurable set avoiding `D`; for finite `D` the fractional chromatic number of t
   `κ(0) = δ²` exactly, `O(3)` averaging, the quadratic bound); asked for the continuity in `g` of the averaged atom
   densities, and the attribution of the earlier bounds; audited the checker (exact sign of each coefficient now taken
   from the rational, not its ball).
+
+## An independent check of the 187-point witness (28 November)
+
+- **What.** `scripts/independent_check_orbit_witness.py` rechecks `data/W_moser_orbit_9_33.json` without any code from
+  `hn/`: elements of `ℚ(√3, √11)` are 4-tuples of rationals with an explicit multiplication table, and all 17 391 pairs
+  are decided exactly, with no floating-point prefilter.
+- **Result.** 187 distinct points; 508 edges at distance 1, 243 at `d² = (9 − √33)/6` and 252 at `(9 + √33)/6`, as in
+  the September run. The formula, written to the encoding stated in
+  `certificates/W_moser_orbit_9_33_drat_trim_verification.txt`, is byte-identical to the recorded one (sha256
+  `1c4572e3…`), so the two geometric pipelines agree exactly. CaDiCaL 3.1.0 (the September run used kissat) refutes it
+  in 2.4 s and drat-trim verifies the proof (53 419 of 93 434 lemmas in the core). Unit edges alone: satisfiable, and
+  the colouring returned is checked to be proper (it makes 142 orbit pairs monochromatic).
+- **Credit.** Contributed by Parham Ardehaly. Log:
+  `certificates/W_moser_orbit_9_33_independent_check.txt`; test: `tests/test_independent_check_orbit_witness.py`.
+

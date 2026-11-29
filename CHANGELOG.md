@@ -12,6 +12,13 @@ including every retracted claim, is the research log,
 ## [Unreleased]
 
 ### Added
+- **An independent check of the 187-point witness (28 November).** `scripts/independent_check_orbit_witness.py`
+  rebuilds `data/W_moser_orbit_9_33.json` with its own arithmetic in `ℚ(√3, √11)` (no code from `hn/`), decides every
+  pair exactly, and finds the same 508 unit edges and 243 + 252 edges at `d² = (9 ∓ √33)/6`. The 5-colouring formula
+  it writes is byte-identical to the recorded one (sha256 `1c4572e3…`); CaDiCaL 3.1.0 refutes it and drat-trim
+  verifies the proof, and the unit edges alone are 5-colourable. New: the script,
+  `tests/test_independent_check_orbit_witness.py` and `certificates/W_moser_orbit_9_33_independent_check.txt`.
+  Contributed by Parham Ardehaly.
 - **`m₁(ℝ³) ≤ 0.15158538` (11 October).** Every measurable set in `ℝ³` with no two points at distance 1 has upper
   density at most `0.15158538`; the published bound was `0.1532996` (DeCorte, Oliveira Filho and Vallentin, Math.
   Program. 2022). The inclusion–exclusion program of Ambrus et al. carried to `ℝ³` (kernel `sin x / x`), with the atom
